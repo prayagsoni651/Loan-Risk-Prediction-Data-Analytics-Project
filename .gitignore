@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+plots/
+loan_profile_report.html
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.vscode/
+.idea/
